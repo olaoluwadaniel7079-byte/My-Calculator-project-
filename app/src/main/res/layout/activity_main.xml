@@ -97,7 +97,7 @@
         <Button android:id="@+id/btn0" android:text="0" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp"/>
         <Button android:id="@+id/btnDot" android:text="." style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp"/>
         <Button android:id="@+id/btnPi" android:text="π" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp"/>
-        <Button android:id="@+id/btnEqual" android:text="=" style="@style/Widget.Material3.Button" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp" app:backgroundTint="@color/material_dynamic_primary40"/>
+        <Button android:id="@+id/btnEqual" android:text="=" style="@style/Widget.Material3.Button" android:layout_width="0dp" android:layout_height="0dp" android:layout_columnWeight="1" android:layout_rowWeight="1" android:layout_margin="4dp"/>
 
     </GridLayout>
 

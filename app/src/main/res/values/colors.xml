@@ -2,4 +2,22 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Green -->
+    <color name="green_primary">#2E7D32</color>
+    <color name="green_on_primary">#FFFFFF</color>
+    <color name="green_primary_container">#A5D6A7</color>
+    <color name="green_on_primary_container">#1B5E20</color>
+
+    <!-- Secondary Green -->
+    <color name="green_secondary">#43A047</color>
+    <color name="green_on_secondary">#FFFFFF</color>
+    <color name="green_secondary_container">#C8E6C9</color>
+    <color name="green_on_secondary_container">#2E7D32</color>
+
+    <!-- Tertiary Green -->
+    <color name="green_tertiary">#66BB6A</color>
+    <color name="green_on_tertiary">#FFFFFF</color>
+    <color name="green_tertiary_container">#E8F5E9</color>
+    <color name="green_on_tertiary_container">#388E3C</color>
 </resources>
